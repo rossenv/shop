@@ -1,20 +1,20 @@
 # Starts the app with no saved data, on either platform. The app ID differs:
 # Android package names can't contain hyphens, so app.json uses two IDs.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 ---
 - runFlow:
     when:
       platform: iOS
     commands:
       - launchApp:
-          appId: com.anonymous.rn-agent-harness
+          appId: com.acme.shop
           clearState: true
 - runFlow:
     when:
       platform: Android
     commands:
       - launchApp:
-          appId: com.anonymous.rnagentharness
+          appId: com.acme.shop
           clearState: true
 - extendedWaitUntil:
     visible:

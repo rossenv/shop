@@ -1,5 +1,5 @@
 # Open an item, mark it done on its own screen, and delete it from there.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 name: Open and delete an item
 tags:
   - todo

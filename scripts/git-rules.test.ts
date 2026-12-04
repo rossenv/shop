@@ -3,8 +3,8 @@ import { checkBranchName, checkCommits, checkVersions } from "./git-rules";
 describe("checkBranchName", () => {
   it.each([
     "feat/ABC-12-add-todo",
-    "fix/RNAH-9-tab-bar-inset",
-    "chore/RNAH-9-harness-setup",
+    "fix/SHOP-9-tab-bar-inset",
+    "chore/SHOP-9-harness-setup",
     "refactor/AB2-1-split-store",
     "hotfix/ABC-7-crash-on-start",
     "release/v1.4.0",
@@ -25,7 +25,7 @@ describe("checkBranchName", () => {
     ["feat/ABC-12-add-todo-", "trailing hyphen"],
     ["release/1.4.0", "release without v"],
     ["release/v1.4", "release without patch"],
-    ["release/RNAH-9-v1.4.0", "release with a ticket ID"],
+    ["release/SHOP-9-v1.4.0", "release with a ticket ID"],
     ["develop", "develop is never a pull request head"],
   ])("rejects %s (%s)", (name) => {
     const problems = checkBranchName(name);
@@ -44,7 +44,7 @@ describe("checkCommits", () => {
   it("accepts commits that start with their ticket ID", () => {
     expect(
       checkCommits([
-        commit("(RNAH-9): Add the CI check job"),
+        commit("(SHOP-9): Add the CI check job"),
         commit("(ABC-12): Add the todo list screen"),
       ]),
     ).toEqual([]);
@@ -54,7 +54,7 @@ describe("checkCommits", () => {
     expect(
       checkCommits([
         commit(
-          "Merge pull request #1 from rossenv/chore/RNAH-9-harness-setup",
+          "Merge pull request #1 from rossenv/chore/SHOP-9-harness-setup",
           2,
         ),
       ]),
@@ -63,11 +63,11 @@ describe("checkCommits", () => {
 
   it.each([
     ["Add the CI check job", "no ticket ID"],
-    ["RNAH-9: Add the CI check job", "no parentheses"],
-    ["(RNAH-9) Add the CI check job", "no colon"],
-    ["(RNAH-9):Add the CI check job", "no space after the colon"],
+    ["SHOP-9: Add the CI check job", "no parentheses"],
+    ["(SHOP-9) Add the CI check job", "no colon"],
+    ["(SHOP-9):Add the CI check job", "no space after the colon"],
     ["(rnah-9): Add the CI check job", "lowercase key"],
-    ["(RNAH-9): ", "no summary"],
+    ["(SHOP-9): ", "no summary"],
   ])("rejects %j (%s)", (subject) => {
     const problems = checkCommits([commit(subject)]);
     expect(problems).toHaveLength(1);

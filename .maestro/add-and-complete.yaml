@@ -1,5 +1,5 @@
 # Add an item to an empty list, then mark it done and not done again, with the count of items left.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 name: Add and complete an item
 tags:
   - todo

@@ -1,11 +1,11 @@
 ---
 name: start-ticket
-description: Use when the teammate starts work on a Jira ticket in this repo, such as "start RNAH-12". Reads the ticket through the Atlassian MCP server, creates the work branch with the right name from the right base, and gives the commit prefix. Supports a dry run.
+description: Use when the teammate starts work on a Jira ticket in this repo, such as "start SHOP-12". Reads the ticket through the Atlassian MCP server, creates the work branch with the right name from the right base, and gives the commit prefix. Supports a dry run.
 ---
 
 # Start a ticket
 
-You need the ticket ID, such as `RNAH-12`. If the teammate didn't give one, ask. The Jira site is `rn-agent-harness.atlassian.net`.
+You need the ticket ID, such as `SHOP-12`. If the teammate didn't give one, ask. The Jira site is `rn-agent-harness.atlassian.net`.
 
 **Dry run.** If the teammate asks for a dry run, do steps 1 to 3, then report the branch, the base, the commit prefix and each Jira write you would make. Create nothing, switch nothing and write nothing to Jira.
 
@@ -14,7 +14,7 @@ You need the ticket ID, such as `RNAH-12`. If the teammate didn't give one, ask.
    - A Bug is `fix`. A Story or Task is `feat`.
    - Use `chore` or `refactor` when the work changes no behaviour, such as tooling or a rename. If you can't tell, ask the teammate.
    - `hotfix` only when the teammate says it's an urgent fix to the released version.
-3. **Name the branch** `<type>/<ticket-id>-<short-name>`. Build the short name from two to five words of the summary: lowercase letters and digits, joined by hyphens, with no dots or other punctuation. Check it: `npm run -s git-rules -- branch <name>`. The commit prefix is `(<ticket-id>): `, as in `(RNAH-12): Add the stats screen`.
+3. **Name the branch** `<type>/<ticket-id>-<short-name>`. Build the short name from two to five words of the summary: lowercase letters and digits, joined by hyphens, with no dots or other punctuation. Check it: `npm run -s git-rules -- branch <name>`. The commit prefix is `(<ticket-id>): `, as in `(SHOP-12): Add the stats screen`.
 4. **Create the branch** from its base: `develop`, or `main` for a hotfix, or the release branch if the teammate says the fix is for a release.
    - If `git status --short` shows uncommitted changes, stop and ask what to do with them.
    - Run `git fetch origin <base>` as a command of its own.

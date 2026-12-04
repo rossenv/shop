@@ -1,7 +1,7 @@
 # Types TITLE into the new-item field and checks the field holds exactly that.
 # A keyboard that is still starting can drop or autocorrect the first
 # characters, so the step retypes before giving up. It doesn't submit.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 ---
 - tapOn:
     id: todo-input

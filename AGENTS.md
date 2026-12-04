@@ -1,4 +1,4 @@
-# rn-agent-harness
+# shop
 
 A React Native template built on Expo and Expo Router. Teams copy it for new apps, and Claude Code and Codex work in it under rules people own. Words such as _rule file_, _ticket ID_ and _back-merge_ mean what `GLOSSARY.md` says.
 

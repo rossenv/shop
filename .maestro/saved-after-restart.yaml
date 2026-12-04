@@ -1,5 +1,5 @@
 # Items are saved on the device: they're still there after the app restarts.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 name: Items survive a restart
 tags:
   - todo

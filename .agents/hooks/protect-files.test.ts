@@ -157,7 +157,7 @@ describe("commands only a person runs (ADR 0001, ADR 0002)", () => {
     "gh pr merge --admin",
     "gh pr merge 12 --admin --merge",
     "gh pr merge 12 --merge --admin",
-    "gh -R rossenv/rn-agent-harness pr merge 12 --admin",
+    "gh -R rossenv/shop pr merge 12 --admin",
     "cd /tmp && gh pr merge 12 --admin",
     "sh -c 'gh pr merge 12 --admin'",
   ])("blocks the admin merge %j", (command) => {

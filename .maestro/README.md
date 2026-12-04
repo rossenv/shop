@@ -26,7 +26,7 @@ After `brew upgrade maestro`, restart the agent. A server that is already runnin
 ## How they're written
 
 - Each top-level `.yaml` file is one flow. Maestro runs only the top level, so `subflows/` holds the shared steps, not flows.
-- Start each flow with `subflows/launch.yaml`, which starts the app with no saved data. `subflows/restart.yaml` restarts it and keeps the data. The app ID differs by platform: `com.anonymous.rn-agent-harness` on iOS and `com.anonymous.rnagentharness` on Android, because Android package names can't contain hyphens. So both helpers launch by platform.
+- Start each flow with `subflows/launch.yaml`, which starts the app with no saved data. `subflows/restart.yaml` restarts it and keeps the data. The app ID differs by platform: `com.acme.shop` on iOS and `com.acme.shop` on Android, because Android package names can't contain hyphens. So both helpers launch by platform.
 - Type into the new-item field with `subflows/type-title.yaml` and a `TITLE`. It checks the field holds exactly that text, and retypes if it doesn't: an emulator keyboard that's still starting can drop or autocorrect the first letters.
 - Check a checkbox with `subflows/assert-checked.yaml` or `subflows/assert-unchecked.yaml` and an `ID`. Android reports the state in `checked`; iOS leaves `checked` false and reads it out as text ("checkbox, checked").
 - Find elements by `testID`, which Maestro matches as `id`. Rows carry the item's ID, so match them with a pattern such as `todo-toggle-.*`.

@@ -1,5 +1,5 @@
 # Asserts the checkbox matching ID is not checked. See assert-checked.yaml.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 ---
 - runFlow:
     when:

@@ -11,7 +11,7 @@ Most pull requests need no review, and an agent may merge them into `develop` or
 
 ## Agents have their own GitHub account
 
-Agents push, open pull requests and merge as the agents' GitHub account (`CodyKnox` here), a collaborator with Write access, not admin. Its token is a classic token with only the `repo` scope, kept in the macOS Keychain as `rn-agent-harness-gh-agent`. `.agents/github-identity.sh` hands it to `gh` and `git` for agent shell commands only:
+Agents push, open pull requests and merge as the agents' GitHub account (`CodyKnox` here), a collaborator with Write access, not admin. Its token is a classic token with only the `repo` scope, kept in the macOS Keychain as `shop-gh-agent`. `.agents/github-identity.sh` hands it to `gh` and `git` for agent shell commands only:
 
 - **Claude Code:** a SessionStart hook in `.claude/settings.json` makes every Bash command load it.
 - **Codex:** start it with `.agents/codex.sh`, which loads it and then runs `codex`. Codex hooks can't set environment variables.

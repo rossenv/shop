@@ -1,0 +1,13 @@
+{
+  "githubRepo": "rossenv/shop",
+  "codeOwner": "rossenv",
+  "agentLogin": "CodyKnox",
+  "agentId": "361872766",
+  "keychainService": "shop-gh-agent",
+  "jiraSite": "rn-agent-harness.atlassian.net",
+  "jiraKey": "SHOP",
+  "iosBundleId": "com.acme.shop",
+  "androidPackage": "com.acme.shop",
+  "scheme": "shop",
+  "appSlug": "shop"
+}

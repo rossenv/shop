@@ -1,6 +1,6 @@
 # Asserts the checkbox matching ID is checked. Android reports the state in
 # `checked`; iOS leaves `checked` false and reads it out as text instead.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 ---
 - runFlow:
     when:

@@ -5,10 +5,10 @@
 # Codex gets it from .agents/codex.sh, which sources it and then starts codex.
 #
 # The token lives in your macOS Keychain, never in a file:
-#   security add-generic-password -a "$USER" -s rn-agent-harness-gh-agent -w
+#   security add-generic-password -a "$USER" -s shop-gh-agent -w
 # Without that Keychain item this file changes nothing, and agents use your own login.
 
-__agent_token="$(security find-generic-password -s rn-agent-harness-gh-agent -w 2>/dev/null)"
+__agent_token="$(security find-generic-password -s shop-gh-agent -w 2>/dev/null)"
 if [ -n "$__agent_token" ]; then
   # gh reads GH_TOKEN before its own stored login.
   export GH_TOKEN="$__agent_token"

@@ -1,15 +1,15 @@
 {
   "expo": {
-    "name": "rn-agent-harness",
-    "slug": "rn-agent-harness",
-    "version": "0.3.0",
+    "name": "shop",
+    "slug": "shop",
+    "version": "0.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rnagentharness",
+    "scheme": "shop",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon",
-      "bundleIdentifier": "com.anonymous.rn-agent-harness"
+      "bundleIdentifier": "com.acme.shop"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,7 +19,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.rnagentharness"
+      "package": "com.acme.shop"
     },
     "web": {
       "output": "server",

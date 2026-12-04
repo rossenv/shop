@@ -1,19 +1,19 @@
 # Stops and starts the app again, keeping its saved data.
-appId: com.anonymous.rn-agent-harness
+appId: com.acme.shop
 ---
 - runFlow:
     when:
       platform: iOS
     commands:
       - launchApp:
-          appId: com.anonymous.rn-agent-harness
+          appId: com.acme.shop
           stopApp: true
 - runFlow:
     when:
       platform: Android
     commands:
       - launchApp:
-          appId: com.anonymous.rnagentharness
+          appId: com.acme.shop
           stopApp: true
 - extendedWaitUntil:
     visible:
